@@ -34,7 +34,7 @@ function connect() {
  if(!enableBot || !host || connecting || connected) return;
  connecting=true;lastError='';record('Intento de conexión');
  try {
-  const options = {host,port:mcPort,username,offline};
+  const options = {host,port:mcPort,username,offline,version:process.env.MC_VERSION || '1.21.90'};
   client = bedrock.createClient(options);
   client.on('join',()=>{connecting=false;connected=true;lastConnected=new Date().toISOString();record('Conexión confirmada');console.log('Bot connected to a permitted Bedrock server');});
   client.on('error',err=>{lastError=String(err?.message||err);record('Error de conexión; consultar registros privados de Render');console.error('Connection error:',lastError);});
