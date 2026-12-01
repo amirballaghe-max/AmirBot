@@ -1,0 +1,16 @@
+{
+  "name": "bedrock-companion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minecraft Bedrock connection monitor and optional bot for servers that permit automation",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.61.0"
+  }
+}
